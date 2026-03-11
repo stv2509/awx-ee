@@ -1,19 +1,39 @@
 ---
 collections:
-  - name: ansible.netcommon
-  - name: ansible.posix
-  - name: ansible.utils
-  - name: ansible.windows
-  - name: awx.awx
-  - name: community.crypto
-  - name: community.dns
-  - name: community.general
-  - name: community.network
-  - name: community.postgresql
-  - name: community.proxysql
-  - name: community.vmware
-  - name: community.windows
-  - name: microsoft.ad
-  - name: vmware.vmware
-  - name: vmware.vmware_rest
+  - name: https://github.com/ansible-collections/ansible.netcommon.git
+    type: git
+  - name: https://github.com/ansible-collections/ansible.posix.git
+    type: git
+  - name: https://github.com/ansible-collections/ansible.utils.git
+    type: git
+  - name: https://github.com/ansible-collections/ansible.windows.git
+    type: git
+  # awx.awx - репозиторий ansible/awx, коллекция может быть в подкаталоге
+  - name: https://github.com/ansible/awx.git#/awx_collection/
+    type: git
+  - name: https://github.com/ansible-collections/community.library_inventory_filtering.git
+    type: git
+  - name: https://github.com/ansible-collections/community.crypto.git
+    type: git
+  - name: https://github.com/ansible-collections/community.dns.git
+    type: git
+  - name: https://github.com/ansible-collections/community.general.git
+    type: git
+  - name: https://github.com/ansible-collections/community.network.git
+    type: git
+  - name: https://github.com/ansible-collections/community.postgresql.git
+    type: git
+  - name: https://github.com/ansible-collections/community.proxysql.git
+    type: git
+  - name: https://github.com/ansible-collections/community.vmware.git
+    type: git
+  - name: https://github.com/ansible-collections/community.windows.git
+    type: git
+  - name: https://github.com/ansible-collections/microsoft.ad.git
+    type: git
+  - name: https://github.com/ansible-collections/vmware.vmware.git
+    type: git
+  - name: https://github.com/ansible-collections/vmware.vmware_rest.git
+    type: git
+...
 

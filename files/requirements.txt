@@ -3,7 +3,9 @@ colorama
 cryptography
 dnspython
 Jinja2
+jmespath
 json5
+netaddr
 pyOpenSSL
 python-dateutil
 python-dotenv

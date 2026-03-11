@@ -1,3 +1,7 @@
 git-lfs [platform:rpm]
+jq [platform:rpm]
+libssh-devel [platform:rpm]
 nc [platform:rpm]
+sshpass [platform:rpm]
 wget [platform:rpm]
+
